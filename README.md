@@ -127,101 +127,53 @@ Data science and machine learning engineer with experience in software engineeri
 
 </div>
 
-## Featured Projects
+## Projects by Technical Stack
 
-### [Pickly — Agentic Voice-to-Voice Product Discovery](https://github.com/ymao21/voice-product-discovery)
+<details open>
+<summary><strong>AI Agents & LLM Systems</strong></summary>
 
-Full-stack AI shopping assistant that turns natural voice or text requests into grounded product recommendations. Combines speech recognition, agentic orchestration, RAG, live web search, and text-to-speech in an interactive product discovery experience.
+<br>
 
-**Highlights**
-- Built a LangGraph agent workflow for intent extraction, planning, retrieval, reranking, refinement, and answer validation.
-- Implemented MCP tools for hybrid retrieval across a 2,615-product Amazon catalog and live web search.
-- Added voice-to-voice interaction with Whisper transcription and TTS, plus stateful follow-up queries that preserve user preferences and constraints.
-- Designed a React interface with ranked product cards, comparison tables, citations, evidence chips, safety checks, and an auditable agent trace.
+- **[Pickly — Agentic Voice-to-Voice Product Discovery](https://github.com/ymao21/voice-product-discovery)**  
+  LangGraph + MCP + RAG + Whisper + React → Built a voice-to-voice AI shopping assistant with hybrid retrieval across a 2,615-product catalog and live web search, stateful refinement, citations, and agent tracing.
 
-**Tech:** Python, LangGraph, MCP, RAG, Chroma, FastAPI, React, Vite, Whisper, OpenAI
+- **[End-to-End RAG System for AI Research Papers](https://github.com/ymao21/end-to-end-RAG-system-for-AI-research-papers)**  
+  Python + embeddings + vector search + LLMs → Built a research-paper QA pipeline covering document ingestion, chunking, semantic retrieval, and grounded answer generation.
 
----
+</details>
 
-### [Classifying and Reimagining Dogs with Deep Learning](https://github.com/ymao21/dog-vision-deep-learning)
+<details open>
+<summary><strong>Computer Vision & Deep Learning</strong></summary>
 
-End-to-end computer vision project for dog image understanding, replacement, and inpainting. Combines supervised classification, object detection, segmentation, pose estimation, geometric warping, GAN-style alignment, and diffusion-based image repair.
+<br>
 
-**Highlights**
-- Fine-tuned a ResNet-50 multi-task classifier on 20K+ Stanford Dogs images.
-- Achieved 86.1% held-out breed classification accuracy across 120 breeds.
-- Built a pose-aware dog replacement pipeline using YOLO, SAM-style segmentation, affine warping, and diffusion refinement.
-- Compared U-Net, edge-guided CNN, and Stable Diffusion inpainting methods.
+- **[Classifying and Reimagining Dogs with Deep Learning](https://github.com/ymao21/dog-vision-deep-learning)**  
+  PyTorch + ResNet-50 + YOLO + segmentation + Stable Diffusion → Trained on 20K+ Stanford Dogs images, achieved 86.1% breed classification accuracy across 120 breeds, and built a pose-aware image replacement and inpainting pipeline.
 
-**Tech:** Python, PyTorch, YOLO, SAM, Stable Diffusion, SDXL, Jupyter
+- **[Speech Emotion Recognition](https://github.com/ymao21/Speech-Emotion-Recognition-)**  
+  Python + audio processing + machine learning → Built an end-to-end speech emotion classification workflow using audio preprocessing, acoustic feature extraction, model training, and evaluation.
 
----
+</details>
 
-### [Speech Emotion Recognition](https://github.com/ymao21/Speech-Emotion-Recognition-)
+<details open>
+<summary><strong>Natural Language Processing</strong></summary>
 
-Machine learning project for classifying emotional states from speech audio. Focuses on audio preprocessing, feature extraction, model training, and evaluation for speech-based emotion recognition.
+<br>
 
-**Highlights**
-- Processed audio signals for supervised emotion classification.
-- Extracted speech/audio features for model input.
-- Trained and evaluated machine learning or deep learning models on labeled emotion data.
-- Explored how acoustic patterns can be used to infer human emotion.
+- **[AI Industry Analysis using NLP Transformer Models](https://github.com/ymao21/AI-Industry-Analysis-using-NLP-Transformer-Models)**  
+  Transformers + Hugging Face + NLP + pandas → Applied transformer-based NLP workflows to industry text data to identify trends, language patterns, and interpretable business insights.
 
-**Tech:** Python, audio processing, machine learning, classification, Jupyter
+</details>
 
----
+<details open>
+<summary><strong>Machine Learning, Recommendation & Time Series</strong></summary>
 
-### [AI Industry Analysis using NLP Transformer Models](https://github.com/ymao21/AI-Industry-Analysis-using-NLP-Transformer-Models)
+<br>
 
-NLP project analyzing AI industry text data with transformer-based models. Designed to extract insights from industry-related documents, articles, or company text using modern language modeling techniques.
+- **[Spotify Song Clustering Recommender](https://github.com/ymao21/spotify-song-clustering-recommender)**  
+  scikit-learn + clustering + similarity search → Built an unsupervised recommendation system that groups songs by audio characteristics and recommends similar tracks.
 
-**Highlights**
-- Applied transformer models to analyze AI industry trends and language patterns.
-- Used NLP preprocessing and embedding/modeling workflows.
-- Organized text data into interpretable insights for industry analysis.
-- Demonstrates practical use of NLP for business and market intelligence.
+- **[Seasonal Influenza Forecasting Models](https://github.com/ymao21/seasonal-influenza-forecasting-models)**  
+  Python + time-series forecasting + machine learning → Modeled seasonal influenza patterns using historical health data and compared forecasting approaches for public-health prediction.
 
-**Tech:** Python, NLP, transformers, Hugging Face, pandas, Jupyter
-
----
-
-### [End-to-End RAG System for AI Research Papers](https://github.com/ymao21/end-to-end-RAG-system-for-AI-research-papers)
-
-Retrieval-Augmented Generation system for querying AI research papers. Builds a pipeline for document ingestion, chunking, embedding, retrieval, and answer generation over research content.
-
-**Highlights**
-- Built an end-to-end RAG workflow for AI research paper question answering.
-- Processed research documents into searchable chunks.
-- Used embeddings/vector search to retrieve relevant paper sections.
-- Connected retrieval results to an LLM-style answer generation flow.
-
-**Tech:** Python, RAG, embeddings, vector search, LLMs, NLP
-
----
-
-### [Spotify Song Clustering Recommender](https://github.com/ymao21/spotify-song-clustering-recommender)
-
-Unsupervised learning project for grouping songs and recommending similar tracks using audio features. Shows how clustering and similarity search can support music recommendation.
-
-**Highlights**
-- Used Spotify/audio feature data to represent songs numerically.
-- Applied clustering to discover song groups with similar musical characteristics.
-- Built recommendation logic based on cluster membership or feature similarity.
-- Demonstrates unsupervised learning in a consumer recommendation setting.
-
-**Tech:** Python, scikit-learn, clustering, recommender systems, pandas, Spotify/audio features
-
----
-
-### [Seasonal Influenza Forecasting Models](https://github.com/ymao21/seasonal-influenza-forecasting-models)
-
-Time-series forecasting project for modeling seasonal influenza patterns. Focuses on predicting flu activity using historical trends and forecasting methods.
-
-**Highlights**
-- Analyzed seasonal influenza data and temporal patterns. 
-- Built forecasting models for public-health time-series prediction.
-- Compared model behavior across seasonal trends.
-- Demonstrates applied machine learning for healthcare and epidemiology.
-
-**Tech:** Python, time-series forecasting, machine learning, pandas, data visualization
-
+</details>
