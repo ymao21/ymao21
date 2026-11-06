@@ -15,7 +15,8 @@
 
 **About**
 
-Data science and machine learning engineer with experience in software engineering and finance. I like building useful things with data, from predictive models and ML workflows to full-stack applications.
+Data Science @ UCHICAGO
+I am interested in building useful things with data, from predictive models and ML workflows to full-stack applications.
 
 **Pronouns:** She/Her/Hers
 
