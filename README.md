@@ -3,7 +3,7 @@
 </h1> 
   
 <p align="center"> 
-  MS Applied Data Science @ UChicago 
+ Data Science @ UChicago 
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 
 I am interested in building useful things with data, from predictive models and ML workflows to full-stack applications.
 
-**Pronouns:** She/Her/Hers
 
 ## Connect With Me
 
