@@ -1,9 +1,9 @@
 <h1 align="center">
-  Yining Mao 
-</h1> 
-  
-<p align="center"> 
- Data Science @ UChicago 
+  Yining Mao
+</h1>
+
+<p align="center">
+  Data Science @ UChicago
 </p>
 
 <p align="center">
@@ -12,11 +12,9 @@
   </a>
 </p>
 
-
 **About**
 
 I am interested in building useful things with data, from predictive models and ML workflows to full-stack applications.
-
 
 ## Connect With Me
 
@@ -108,24 +106,6 @@ I am interested in building useful things with data, from predictive models and 
   </tr>
 </table>
 
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer&animation=fadeIn" />
-
-<br>
-
-### Let's build something that matters.
- 
-<br>
-
-
-![Wave](https://raw.githubusercontent.com/ymao21/ymao21/main/assets/wave.gif)
-
-</div>
-
 ## Projects by Technical Stack
 
 <details open>
@@ -139,16 +119,15 @@ I am interested in building useful things with data, from predictive models and 
 - **[End-to-End RAG System for AI Research Papers](https://github.com/ymao21/end-to-end-RAG-system-for-AI-research-papers)**  
   Python + embeddings + vector search + LLMs → Built a research-paper QA pipeline covering document ingestion, chunking, semantic retrieval, and grounded answer generation.
 
+</details>
 
-  <details open>
+<details open>
 <summary><strong>MLOps & Production ML</strong></summary>
 
 <br>
 
 - **[Hotel Booking Cancellation Prediction — End-to-End MLOps Pipeline](https://github.com/ymao21/hotel-cancellation-mlops)**  
   DVC + Airflow + MLflow + FLAML + FastAPI + Docker + Evidently → Built a pipeline to predict cancellations across ~119K hotel bookings. It covers data versioning, orchestrated training, experiment tracking, AutoML model selection (XGBoost, 0.88 CV ROC-AUC), API serving in Docker, and drift monitoring.
-
-</details>
 
 </details>
 
@@ -175,7 +154,6 @@ I am interested in building useful things with data, from predictive models and 
 
 </details>
 
-
 <details open>
 <summary><strong>Machine Learning, Recommendation & Time Series</strong></summary>
 
@@ -188,3 +166,19 @@ I am interested in building useful things with data, from predictive models and 
   Python + time-series forecasting + machine learning → Modeled seasonal influenza patterns using historical health data and compared forecasting approaches for public-health prediction.
 
 </details>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer&animation=fadeIn" />
+
+<br>
+
+### Let's build something that matters.
+
+<br>
+
+![Wave](https://raw.githubusercontent.com/ymao21/ymao21/main/assets/wave.gif)
+
+</div>
