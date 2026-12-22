@@ -139,6 +139,17 @@ I am interested in building useful things with data, from predictive models and 
 - **[End-to-End RAG System for AI Research Papers](https://github.com/ymao21/end-to-end-RAG-system-for-AI-research-papers)**  
   Python + embeddings + vector search + LLMs → Built a research-paper QA pipeline covering document ingestion, chunking, semantic retrieval, and grounded answer generation.
 
+
+  <details open>
+<summary><strong>MLOps & Production ML</strong></summary>
+
+<br>
+
+- **[Hotel Booking Cancellation Prediction — End-to-End MLOps Pipeline](https://github.com/ymao21/hotel-cancellation-mlops)**  
+  DVC + Airflow + MLflow + FLAML + FastAPI + Docker + Evidently → Built a pipeline to predict cancellations across ~119K hotel bookings. It covers data versioning, orchestrated training, experiment tracking, AutoML model selection (XGBoost, 0.88 CV ROC-AUC), API serving in Docker, and drift monitoring.
+
+</details>
+
 </details>
 
 <details open>
